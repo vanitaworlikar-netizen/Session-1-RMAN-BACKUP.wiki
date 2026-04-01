@@ -9,3 +9,19 @@ To take a complete and recoverable backup, the database should be in ARCHIVELOG 
 To start the RMAN backup process, first ensure that the database is running and in OPEN mode so that the datafiles can be accessed. After that, go to the operating system prompt ($) and type "rman target /". This command will open the RMAN utility and connect it to the target database, after which the RMAN prompt will appear, allowing you to perform backup operations.
 
 <img width="726" height="186" alt="image" src="https://github.com/user-attachments/assets/fa9c0f23-701f-434a-859c-e96c693cb998" />
+***
+
+**We can take backups in various ways depending on our requirements.**
+
+* Full database backup
+* Database backup along with archive logs
+* Backup of individual datafiles
+
+For a full database backup, we simply need to execute the command backup database; at the RMAN prompt. This command backs up all the datafiles, control file, and SPFILE. RMAN automatically creates the required path and stores the backup data, and the location is displayed in the output. Typically, the datafiles are stored in backup sets, while the control file and SPFILE are stored in autobackup.
+
+<img width="753" height="538" alt="image" src="https://github.com/user-attachments/assets/7ef380ee-6d4d-46b0-8d5c-6f6019cfa68a" />
+
+After the backup is completed, the RMAN backup files are generated and stored in the specified path, as shown in the output.
+
+<img width="727" height="130" alt="image" src="https://github.com/user-attachments/assets/d4ce5d4d-806c-4e48-93de-a964068fe35c" />
+
