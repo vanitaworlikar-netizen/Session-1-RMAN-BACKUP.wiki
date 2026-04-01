@@ -1,4 +1,4 @@
-** *Rman Backup:**
+**Rman Backup:**
 
 RMAN (Recovery Manager) backup is used to restore and recover data the old data in an Oracle database. If any datafile, control file, or redo log file is deleted or corrupted, we can restore it from the backup and recover the database to a consistent and up-to-date state.
 
