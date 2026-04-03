@@ -20,6 +20,8 @@ To start the RMAN backup process, first ensure that the database is running and 
 For a full database backup, we simply need to execute the command backup database; at the RMAN prompt. This command backs up all the datafiles, control file, and SPFILE. RMAN automatically creates the required path and stores the backup data, and the location is displayed in the output. Typically, the datafiles are stored in backup sets, while the control file and SPFILE are stored in autobackup.
 
 <img width="753" height="538" alt="image" src="https://github.com/user-attachments/assets/7ef380ee-6d4d-46b0-8d5c-6f6019cfa68a" />
+***
+
 
 After the backup is completed, the RMAN backup files are generated and stored in the specified path, as shown in the output.
 
