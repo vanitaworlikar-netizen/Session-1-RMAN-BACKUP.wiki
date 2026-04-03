@@ -22,6 +22,9 @@ For a full database backup, we simply need to execute the command backup databas
 <img width="753" height="538" alt="image" src="https://github.com/user-attachments/assets/7ef380ee-6d4d-46b0-8d5c-6f6019cfa68a" />
 ***
 
+**RMAN ‘LIST BACKUP’ command displays all backup sets, showing details such as backup type, size, device type, elapsed time, completion time, and the datafiles included in each backup; for example, the full backup completed on 03-APR-26 includes system01.dbf, sysaux01.dbf, undotbs01.dbf, and users01.dbf.**
+
+<img width="969" height="452" alt="image" src="https://github.com/user-attachments/assets/048db4ec-a5bb-4ab6-97c9-99ff127efc75" />
 ***
 
 
