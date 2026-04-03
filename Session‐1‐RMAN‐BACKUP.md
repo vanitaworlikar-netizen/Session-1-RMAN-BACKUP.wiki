@@ -38,7 +38,7 @@ We can also take a backup along with archive logs by using the command backup da
 
 ***
 
-We can take backup one by datafile like, I have one datafile users01.dbf, I want to backup that specific datafile, for that I have to know at first the file_id (1,2,3,5,7…) that file id get to know from dba_data_files view. We have type the command for backup “backup datafile 7;"
+**We can take backup one by datafile like, I have one datafile users01.dbf, I want to backup that specific datafile, for that I have to know at first the file_id (1,2,3,5,7…) that file id get to know from dba_data_files view. We have type the command for backup “backup datafile 7;"**
 
 <img width="762" height="531" alt="image" src="https://github.com/user-attachments/assets/f5f7f2a8-19fb-4ccc-8213-f73f3c93b339" />
 ***
@@ -46,6 +46,17 @@ We can take backup one by datafile like, I have one datafile users01.dbf, I want
 ***
 
 **If the users01.dbf datafile gets deleted for any reason, the database will generate errors and the corresponding tablespace will become inaccessible.**
+
+<img width="915" height="369" alt="image" src="https://github.com/user-attachments/assets/50afec25-8ec9-4c7c-8216-26eab5675bd1" />
+
+***
+
+**We can restore the database from a full backup or a specific datafile backup; if a specific datafile backup is not available, we need to start the database in mount mode, restore and recover the datafile using RMAN with ‘RESTORE DATAFILE 7’ and ‘RECOVER DATAFILE 7’, and then bring the tablespace online using ‘ALTER TABLESPACE users ONLINE’.**
+
+<img width="883" height="34" alt="image" src="https://github.com/user-attachments/assets/ba3c61d9-efdf-42fd-87fa-03338a9badb9" />
+
+<img width="893" height="39" alt="image" src="https://github.com/user-attachments/assets/780d17c5-5406-48b7-ba21-31b805ab0cf4" />
+
 
 
 
