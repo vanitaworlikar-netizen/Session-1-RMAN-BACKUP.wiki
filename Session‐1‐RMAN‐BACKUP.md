@@ -64,6 +64,9 @@ We can also take a backup along with archive logs by using the command backup da
 
 <img width="911" height="373" alt="image" src="https://github.com/user-attachments/assets/4e753ce1-e9b2-4cfb-901c-7c372f82c374" />
 
+**Similarly, any specific datafile can be restored using this method**
+
+<img width="888" height="212" alt="image" src="https://github.com/user-attachments/assets/33fb0462-bb2d-4e0d-8adb-85f558a9cc6a" />
 
 
 
