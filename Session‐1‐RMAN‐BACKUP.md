@@ -31,6 +31,8 @@ For a full database backup, we simply need to execute the command backup databas
 <img width="969" height="452" alt="image" src="https://github.com/user-attachments/assets/048db4ec-a5bb-4ab6-97c9-99ff127efc75" />
 ***
 
+***
+
 
 After the backup is completed, the RMAN backup files are generated and stored in the specified path, as shown in the output.
 
