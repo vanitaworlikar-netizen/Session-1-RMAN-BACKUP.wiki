@@ -43,3 +43,5 @@ We can take backup one by datafile like, I have one datafile users01.dbf, I want
 <img width="762" height="531" alt="image" src="https://github.com/user-attachments/assets/f5f7f2a8-19fb-4ccc-8213-f73f3c93b339" />
 
 
+
+
