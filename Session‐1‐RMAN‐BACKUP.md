@@ -60,7 +60,7 @@ We can also take a backup along with archive logs by using the command backup da
 ***
 <img width="902" height="321" alt="image" src="https://github.com/user-attachments/assets/53205877-c6fd-4a14-8235-fbab5c939522" />
 
-**Now its going to reflect the datafile in same path:**
+**Now, the datafile will be restored and reflected in the same path.:**
 
 <img width="911" height="373" alt="image" src="https://github.com/user-attachments/assets/4e753ce1-e9b2-4cfb-901c-7c372f82c374" />
 
