@@ -41,6 +41,13 @@ We can also take a backup along with archive logs by using the command backup da
 We can take backup one by datafile like, I have one datafile users01.dbf, I want to backup that specific datafile, for that I have to know at first the file_id (1,2,3,5,7…) that file id get to know from dba_data_files view. We have type the command for backup “backup datafile 7;"
 
 <img width="762" height="531" alt="image" src="https://github.com/user-attachments/assets/f5f7f2a8-19fb-4ccc-8213-f73f3c93b339" />
+***
+
+***
+
+**If the users01.dbf datafile gets deleted for any reason, the database will generate errors and the corresponding tablespace will become inaccessible.**
+
+
 
 
 
