@@ -11,6 +11,8 @@ To start the RMAN backup process, first ensure that the database is running and 
 <img width="726" height="186" alt="image" src="https://github.com/user-attachments/assets/fa9c0f23-701f-434a-859c-e96c693cb998" />
 ***
 
+***
+
 **We can take backups in various ways depending on our requirements.**
 
 * Full database backup
