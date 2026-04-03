@@ -25,9 +25,13 @@ After the backup is completed, the RMAN backup files are generated and stored in
 
 <img width="727" height="130" alt="image" src="https://github.com/user-attachments/assets/d4ce5d4d-806c-4e48-93de-a964068fe35c" />
 ***
+
+***
 We can also take a backup along with archive logs by using the command backup database plus archivelog; at the RMAN prompt, which backs up all datafiles, control file, SPFILE, and both current and archived redo log files, and stores them in the specified path with a date and time format.
 
 <img width="722" height="409" alt="image" src="https://github.com/user-attachments/assets/336a29f1-6c3c-401d-ae9f-77828c086141" />
+***
+
 ***
 
 We can take backup one by datafile like, I have one datafile users01.dbf, I want to backup that specific datafile, for that I have to know at first the file_id (1,2,3,5,7…) that file id get to know from dba_data_files view. We have type the command for backup “backup datafile 7;"
