@@ -33,9 +33,9 @@ For a full database backup, we simply need to execute the command backup databas
 ***
 
 AMZON recovery folder has archivelogs, backups, online logs, and a control file to help manage database recovery.
-***
-<img width="887" height="158" alt="image" src="https://github.com/user-attachments/assets/71d5a344-8240-4f7b-9c1f-906434d37e19" />
 
+<img width="887" height="158" alt="image" src="https://github.com/user-attachments/assets/71d5a344-8240-4f7b-9c1f-906434d37e19" />
+***
 
 After the backup is completed, the RMAN backup files are generated and stored in the specified path, as shown in the output.
 
