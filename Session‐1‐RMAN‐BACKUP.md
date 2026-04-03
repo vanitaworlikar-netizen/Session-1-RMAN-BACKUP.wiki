@@ -65,6 +65,8 @@ We can also take a backup along with archive logs by using the command backup da
 **Similarly, any specific datafile can be restored using this method**
 
 <img width="888" height="212" alt="image" src="https://github.com/user-attachments/assets/33fb0462-bb2d-4e0d-8adb-85f558a9cc6a" />
+
+
 ***
 
 **After completing the datafile recovery using RMAN, the RMAN session was exited, and then the specific tablespace ‘users’ was brought online using the SQL command ‘ALTER TABLESPACE users ONLINE’, confirming that the tablespace was successfully altered.**
